@@ -34,7 +34,15 @@ public class ChatStreamController {
         log.info("AI-Provider: {}", provider);
         log.info("AI-Model: {}", model);
         log.info("Message: {}", messageInput);
+        //add user message to converstion history
+        //get conversation history with token limit
+        //send message and history to the api call to ai
+        //ai response will be saved to converstion history
+        //response will be shown to user
 
+        //storage (in memeory)
+        //conversation id
+        //token management
         ChatClient chatClient = modelService.getChatClient(provider);
         log.info("ChatClient class: {}", chatClient.getClass().getName());
         log.info("chatClient: {}", chatClient);
